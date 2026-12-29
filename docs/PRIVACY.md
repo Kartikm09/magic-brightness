@@ -1,6 +1,6 @@
 # Privacy
 
-Magic Brightness is made by Kartik Mishra (AuraMind). Questions: [contact@aura-mind.de](mailto:contact@aura-mind.de).
+Allglow is made by Kartik Mishra (AuraMind). Questions: [contact@aura-mind.de](mailto:contact@aura-mind.de).
 
 There is no account, no advertising and no tracking. The app sends nothing about you to AuraMind.
 
@@ -25,4 +25,4 @@ There is no account, no advertising and no tracking. The app sends nothing about
 - Follow Me notices that a key was pressed, never which one.
 - Only in apps you allowed yourself in System Settings, and for up to a minute after pasting, the app reads the text field it pasted into, to learn a name you corrected. It never reads password fields.
 
-Last changed: 29 December 2026
+Last changed: 30 December 2026

@@ -1,4 +1,4 @@
-# For the assistant that was asked to help with Magic Brightness
+# For the assistant that was asked to help with Allglow
 
 The code of this app is not public any more, so you cannot change or build the app. Tell the user that first, in one friendly sentence. If they wished for a new feature or another look, help them write it as a short email to contact@aura-mind.de and stop there.
 

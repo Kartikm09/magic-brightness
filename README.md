@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="docs/images/icon.png" width="112" alt="Magic Brightness icon">
+<img src="docs/images/icon.png" width="112" alt="Allglow icon">
 
-# Magic Brightness
+# Allglow
 
 ### Every screen. One slider.
 
-[<img src="docs/images/download.png" width="230" alt="Download for Mac">](https://github.com/Kartikm09/magic-brightness/releases/latest/download/Magic-Brightness.dmg)
+[<img src="docs/images/download.png" width="230" alt="Download for Mac">](https://github.com/Kartikm09/magic-brightness/releases/latest/download/Allglow.dmg)
 
 Free · Mac with Apple silicon · macOS 14 or later
 
-[New in 5.0](https://github.com/Kartikm09/magic-brightness/releases/latest) · [How to install](#install)
+[New in 6.0](https://github.com/Kartikm09/magic-brightness/releases/latest) · [How to install](#install)
 
 <picture>
 <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/together.jpg">
@@ -67,8 +67,8 @@ A recording goes straight to the voice service you chose, and only when you talk
 
 ## Install
 
-1. [Download Magic Brightness](https://github.com/Kartikm09/magic-brightness/releases/latest/download/Magic-Brightness.dmg) and open the file.
-2. Drag **Magic Brightness** to **Applications** and open it there.
+1. [Download Allglow](https://github.com/Kartikm09/magic-brightness/releases/latest/download/Allglow.dmg) and open the file.
+2. Drag **Allglow** to **Applications** and open it there.
 3. macOS says it could not verify the app. Click **Done**.
 4. Open **System Settings > Privacy & Security**, scroll to **Security** and click **Open Anyway**. You do this once.
 
@@ -88,11 +88,13 @@ If a monitor does not react, look for **DDC/CI** in its own menu and switch it o
 
 ## Questions
 
+**Where is Magic Brightness?** Here. The app got a new name and a new icon in version 6.0. Version 4.6 and later update by themselves, and your settings, keys and history stay.
+
 **What does it cost?** Nothing. You may use this version for as long as you like, at home and at work. Later versions may cost money. Voice typing uses your own key, and that service charges you.
 
 **Does it need access to my whole Mac?** No. Brightness, sound and Follow Me need no permission. Voice typing asks for the microphone and adds a small input method, like Apple's own dictation, that puts your words into the text box.
 
-**Can I use it with MonitorControl, Lunar or BetterDisplay?** Use one at a time, or your displays are dimmed twice. Magic Brightness pauses by itself while MonitorControl is open.
+**Can I use it with MonitorControl, Lunar or BetterDisplay?** Use one at a time, or your displays are dimmed twice. Allglow pauses by itself while MonitorControl is open.
 
 **Is the code public?** No. This page has the downloads, the guide and the place to report problems.
 
@@ -115,4 +117,4 @@ You may use the app for free. You may not sell it, pass it on, or use its code, 
 
 The way it talks to displays was learned from [MonitorControl](https://github.com/MonitorControl/MonitorControl) (MIT License, see [THIRD_PARTY.md](THIRD_PARTY.md)).
 
-Mac, macOS and MacBook are trademarks of Apple Inc. Magic Brightness is not made or checked by Apple.
+Mac, macOS and MacBook are trademarks of Apple Inc. Allglow is not made or checked by Apple.

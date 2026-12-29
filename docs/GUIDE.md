@@ -13,6 +13,8 @@
 
 A short film shows what the app does: brightness, Follow Me, sound and voice typing. Click **Next** after each part. Then the app sets itself up with you: your desk, voice typing if you want it, a try with your own key, and start at login. **Not now** skips voice typing. **Finish** opens the panel below the icon in the menu bar.
 
+The film plays once more after you install the app again and after an update. The setup does not come back by itself.
+
 **Play the film** and **Set up again** in the ⋯ menu bring both back. **Check this Mac** in the same menu shows what works on your Mac.
 
 A MacBook without another display is fine. Voice typing, sound and the brightness of the built-in screen work there.
@@ -62,13 +64,13 @@ The service charges your account. Claude keys do not work here, because Claude d
 
 - **Tidy up what I say**: "um" disappears, and when you correct yourself only the final version stays. "Let's meet at two, no, at three" becomes "Let's meet at three". The history also keeps your exact words.
 - **Mute other sound**: music and videos are silent while you talk, and come back afterwards.
-- **Into the text box**: this adds a small input method, "Magic Brightness Voice", to `~/Library/Input Methods`. It works like Apple's own dictation, in every app with a normal text box. It only puts in your words. It gets no key presses and does not read your text. It takes words only from Magic Brightness and refuses other programs. The same switch removes it.
+- **Into the text box**: this adds a small input method, "Allglow Voice", to `~/Library/Input Methods`. It works like Apple's own dictation, in every app with a normal text box. It only puts in your words. It gets no key presses and does not read your text. It takes words only from Allglow and refuses other programs. The same switch removes it.
 - **On the right screen**: the voice sign appears on the screen where your cursor is.
 - **The text is always copied** too, so you never have to say it twice. If a text box does not take it, press ⌘V.
 - **History** keeps your texts, ready to copy. If something was not understood, the recording waits there for 14 days and **Retry** sends it again.
 - Choose the languages you speak. You can mix them.
 - Add names and terms it should know under **My words**.
-- Optional: if you also allow an app for Magic Brightness under **Privacy & Security > System & App Protection Override**, a wrongly heard name that you correct in that app is remembered. Voice typing does not need this.
+- Optional: if you also allow an app for Allglow under **Privacy & Security > System & App Protection Override**, a wrongly heard name that you correct in that app is remembered. Voice typing does not need this.
 
 What happens to your data: the microphone is on only while you hold the key, or after you pressed it twice until you press it again. The sound goes straight to the service you chose. With **Tidy up** the text goes there a second time. Your keys are kept in files that only the security chip of your Mac can open, so they are useless on another computer. A program that runs under your own name on this Mac could still ask the chip to open them. The history and its recordings stay on this Mac in `~/Library/Application Support/Magic Brightness`. They are not encrypted by the app. You can delete them or switch the history off. Of texts that were understood, the last 20 recordings are kept. Only in apps you allowed that way, and for up to a minute after pasting, the app reads the text field it pasted into, to notice corrections. It never reads password fields.
 
@@ -81,7 +83,7 @@ What happens to your data: the microphone is on only while you hold the key, or 
 
 You can also send wishes that way. The email opens in your own mail app. You read it and send it yourself.
 
-If the app stops right after opening twice in a row, a small window opens the next time. There you can use the version before or start with fresh settings. If nothing opens at all, [download the newest version](https://github.com/Kartikm09/magic-brightness/releases/latest/download/Magic-Brightness.dmg) and drag it to **Applications** again. Your settings stay.
+If the app stops right after opening twice in a row, a small window opens the next time. There you can use the version before or start with fresh settings. If nothing opens at all, [download the newest version](https://github.com/Kartikm09/magic-brightness/releases/latest/download/Allglow.dmg) and drag it to **Applications** again. Your settings stay.
 
 ## Updates
 
@@ -90,6 +92,7 @@ From version 4.6 on the app updates itself. It asks GitHub every six hours wheth
 - It takes only versions signed with the same certificate as the app you have, and never an older one.
 - If a new version does not start, the old one comes back by itself. It is also kept as a zip file in `~/Library/Application Support/Magic Brightness`.
 - **Update by itself** in the ⋯ menu switches this off. Then the app looks only when you choose **Check for updates**.
+- The app was called Magic Brightness until version 5.0. After the update to 6.0 it changes the name of its file in Applications by itself, a little later, when you are not using the Mac. If you dragged Allglow in by hand, the panel offers to remove the old app. The folder with your settings keeps its old name.
 - With version 4.5 or older, download the new version once by hand and drag it to **Applications**.
 
 ## After a macOS update
