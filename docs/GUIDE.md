@@ -79,7 +79,7 @@ What happens to your data: the microphone is on only while you hold the key, or 
 3. If a monitor does not react, look for **DDC/CI** in its own menu and switch it on.
 4. Choose **Contact the developer** in the ⋯ menu and write what went wrong.
 
-**Fix a problem** and **Make it yours** in version 4.7 needed the code of the app. The code is not public any more, so an assistant can still help you look for the cause, but it cannot change the app.
+You can also send wishes that way. The email opens in your own mail app. You read it and send it yourself.
 
 If the app stops right after opening twice in a row, a small window opens the next time. There you can use the version before or start with fresh settings. If nothing opens at all, [download the newest version](https://github.com/Kartikm09/magic-brightness/releases/latest/download/Magic-Brightness.dmg) and drag it to **Applications** again. Your settings stay.
 

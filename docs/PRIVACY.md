@@ -17,7 +17,7 @@ There is no account, no advertising and no tracking. The app sends nothing about
 | You use voice typing | Your recording, the languages you chose and your own words list. With **Tidy up what I say** the text goes there a second time. | The service you chose, with your own key. Its privacy rules apply. |
 | The app looks for a new version, every six hours | A normal request to GitHub. GitHub sees your internet address. You can switch this off in the ⋯ menu. | GitHub |
 | You choose **Contact the developer** | A report about your Mac's model, displays and settings. You read it first and send it yourself. | contact@aura-mind.de |
-| You start an assistant with **Fix a problem** or **Make it yours** | Your request, your displays and settings. Never your keys or what you said. | The assistant you chose, on your own subscription |
+| You start an assistant with **Fix a problem** or **Make it yours** (only in version 4.7 and older) | Your request, your displays and settings. Never your keys or what you said. | The assistant you chose, on your own subscription |
 
 ## Microphone and text
 
@@ -25,4 +25,4 @@ There is no account, no advertising and no tracking. The app sends nothing about
 - Follow Me notices that a key was pressed, never which one.
 - Only in apps you allowed yourself in System Settings, and for up to a minute after pasting, the app reads the text field it pasted into, to learn a name you corrected. It never reads password fields.
 
-Last changed: 28 December 2026
+Last changed: 29 December 2026
