@@ -10,7 +10,7 @@
 
 Free · Mac with Apple silicon · macOS 14 or later
 
-[Watch the film](docs/film.mp4) · [New in 5.0](https://github.com/Kartikm09/magic-brightness/releases/latest) · [How to install](#install)
+[New in 5.0](https://github.com/Kartikm09/magic-brightness/releases/latest) · [How to install](#install)
 
 <picture>
 <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/together.jpg">
