@@ -1,30 +1,69 @@
 <div align="center">
 
-<img src="docs/images/icon.png" width="128" alt="Magic Brightness icon">
+<img src="docs/images/icon.png" width="112" alt="Magic Brightness icon">
 
 # Magic Brightness
 
-**One slider for the brightness of all your screens.**
-
-Your monitors follow your Mac, or you set each one alone.<br>
-Speaker volume and voice typing are in the same small panel in your menu bar.
+### Every screen. One slider.
 
 [<img src="docs/images/download.png" width="230" alt="Download for Mac">](https://github.com/Kartikm09/magic-brightness/releases/latest/download/Magic-Brightness.dmg)
 
-Free test version · Mac with Apple silicon · macOS 14 or later
+Free · Mac with Apple silicon · macOS 14 or later
 
-<img src="docs/images/together.jpg" width="760" alt="Three displays and a MacBook with the same picture. Below them the panel with one brightness slider for each screen">
+[Watch the film](docs/film.mp4) · [New in 5.0](https://github.com/Kartikm09/magic-brightness/releases/latest) · [How to install](#install)
+
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="docs/images/together.jpg">
+<img src="docs/images/hero.webp" width="880" alt="One slider moves, and three displays and a MacBook get darker and brighter together">
+</picture>
+
+<br><br>
+
+## Together, or each on its own.
+
+Change the brightness of your Mac and every monitor changes with it.<br>
+Or give each screen its own level.
+
+<img src="docs/images/separate.jpg" width="880" alt="Three displays and a MacBook, each with its own brightness">
+
+<br><br>
+
+## Follow Me. Light where you work.
+
+The screen you work on stays bright. The others rest until you move there.
+
+<img src="docs/images/follow-me.jpg" width="880" alt="The display with the pointer is bright, the others are dark">
+
+<br><br>
+
+## Sound, in the same place.
+
+Choose where it plays and how loud each speaker is,<br>
+also on displays that let a Mac change their volume.
+
+<img src="docs/images/sound.jpg" width="880" alt="Volume sliders for the Mac and three displays">
+
+<br><br>
+
+## Say it. It is written.
+
+Hold a key, talk, let go. Your words appear in the text box.<br>
+Voice typing uses your own key from OpenAI, Google, Groq, Mistral or OpenRouter.
+
+<img src="docs/images/voice.jpg" width="880" alt="Spoken words are turned into text for an email">
+
+<br><br>
+
+## Private from the start.
+
+No account. No tracking. Brightness and sound stay on your Mac.<br>
+A recording goes straight to the voice service you chose, and only when you talk.
+
+[Read about privacy](docs/PRIVACY.md)
 
 </div>
 
-## What it does
-
-| | |
-| --- | --- |
-| <img src="docs/images/separate.jpg" alt="Each display at its own brightness"> | **Brightness**<br>Change your Mac's brightness and every monitor changes with it. Or give each monitor its own level. New displays appear by themselves. |
-| <img src="docs/images/follow-me.jpg" alt="One bright display, the others are dark"> | **Follow Me**<br>The screen you work on stays bright. The others rest until you move there. |
-| <img src="docs/images/sound.jpg" alt="Volume sliders for the Mac and three displays"> | **Sound**<br>Choose where the sound plays and how loud each speaker is, also on displays that let a Mac change their volume. |
-| <img src="docs/images/voice.jpg" alt="Spoken words appear in an email"> | **Voice typing**<br>Hold a key, talk, let go. Your words appear in the text box. Works with your own key from OpenAI, Google, Groq, Mistral or OpenRouter. |
+<br>
 
 ## Install
 
@@ -33,7 +72,7 @@ Free test version · Mac with Apple silicon · macOS 14 or later
 3. macOS says it could not verify the app. Click **Done**.
 4. Open **System Settings > Privacy & Security**, scroll to **Security** and click **Open Anyway**. You do this once.
 
-macOS shows this because Apple has not checked this test version yet. Only continue if you downloaded the app from this page. Apple explains the steps [here](https://support.apple.com/en-us/102445).
+macOS shows this because Apple has not checked the app yet. Only continue if you downloaded it from this page. Apple explains the steps [here](https://support.apple.com/en-us/102445).
 
 After that the app updates itself.
 
@@ -49,9 +88,7 @@ If a monitor does not react, look for **DDC/CI** in its own menu and switch it o
 
 ## Questions
 
-**What does it cost?** Nothing. This is a test version, and you may use it for as long as you like, at home and at work. Later versions may cost money. Voice typing uses your own key, and that service charges you.
-
-**What happens to my data?** Brightness and sound stay on your Mac. For voice typing your recording goes straight to the service you chose. There is no account and no tracking. Read more in [Privacy](docs/PRIVACY.md).
+**What does it cost?** Nothing. You may use this version for as long as you like, at home and at work. Later versions may cost money. Voice typing uses your own key, and that service charges you.
 
 **Does it need access to my whole Mac?** No. Brightness, sound and Follow Me need no permission. Voice typing asks for the microphone and adds a small input method, like Apple's own dictation, that puts your words into the text box.
 
@@ -68,7 +105,7 @@ If a monitor does not react, look for **DDC/CI** in its own menu and switch it o
 - [Report a problem](https://github.com/Kartikm09/magic-brightness/issues/new/choose), or choose **Contact the developer** in the ⋯ menu
 - Private questions: [contact@aura-mind.de](mailto:contact@aura-mind.de)
 
-This is a test version and it has been tried on only a few Macs. Every report helps.
+The app is new and has been tried on only a few Macs. Every report helps.
 
 ## License
 
@@ -77,3 +114,5 @@ Copyright © 2026 Kartik Mishra. A product of AuraMind.
 You may use the app for free. You may not sell it, pass it on, or use its code, design or name in another product. See [LICENSE](LICENSE).
 
 The way it talks to displays was learned from [MonitorControl](https://github.com/MonitorControl/MonitorControl) (MIT License, see [THIRD_PARTY.md](THIRD_PARTY.md)).
+
+Mac, macOS and MacBook are trademarks of Apple Inc. Magic Brightness is not made or checked by Apple.
